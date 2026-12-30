@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.350.1"
+  version: "0.350.2"
   python_check_max: "3.14"
 
 recipe:
@@ -12,7 +12,7 @@ recipe:
 source:
   url: https://pypi.org/packages/source/s/strawberry-graphql/strawberry_graphql-${{ version }}.tar.gz
   # the SHA256 gets updated by the bot
-  sha256: 280fdea7b71ffb97948d9e2fe8908ba1780eea6d188a3b1a108a1cdf9abab2d9
+  sha256: 4b71384d056a0e1f1c29946347a0b9d0b1bfcf2c6fd749b9383c9094a98ddf7f
 
 build:
   # the build number gets reset by the bot
